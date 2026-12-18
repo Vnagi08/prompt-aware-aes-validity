@@ -22,7 +22,7 @@ Wrong-prompt test: max |mean change| = 0.000000 for every trait, every wrong pro
 
 ## Weight check (trained vs initial weights)
 
-On every prompt, 82 of 176 weight tensors are bit-identical to their initial values (max |diff| = 0):
+On every prompt, 82 of 276 weight tensors are bit-identical to their initial values (max |diff| = 0):
 - prompt encoder (19): prompt/embeddings, pos_prompt/embeddings, prompt_zcnn (2), prompt_avg_zcnn (2), multi_head_attention_9 (8), lstm_9 (3), attention_11 (2)
 - query and key projections of the 9 prompt-essay attention layers (multi_head_attention_pe*, dense kernel+bias for query and key: 36)
 - after that attention (length-one sequences): recurrent_kernel of lstm_10..18 (9) and att_v/att_W of attention_12..20 (18)
