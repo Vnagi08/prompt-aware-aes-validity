@@ -1,0 +1,24 @@
+# Python environment used for the experiments (Kaggle notebook image, Python 3.13, 2x NVIDIA T4).
+# ProTACT itself is cloned from https://github.com/doheejin/ProTACT by code/01_setup_protact.py,
+# which also applies the three compatibility fixes described in the README.
+# Versions are those of the runs reported in the paper; nearby versions should work.
+
+tensorflow==2.21.*
+tf_keras==2.21.*          # legacy Keras 2 interface (run with TF_USE_LEGACY_KERAS=1)
+numpy
+scipy
+pandas
+scikit-learn
+nltk                      # tagger and tokenizer data are downloaded by the scripts
+psutil
+
+# Relevance gate and fixed similarity rule (all-MiniLM-L6-v2 sentence embeddings)
+sentence-transformers
+torch
+
+# EPCTS re-implementation (code/epcts_pr.py: Qwen2.5-3B-Instruct segmentation)
+transformers
+accelerate                # needed for device_map="auto"
+
+# Optional: downloads GloVe 6B 50d inside Kaggle notebooks
+kagglehub
